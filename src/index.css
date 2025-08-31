@@ -1,0 +1,12 @@
+/* Tailwind v4 : une seule ligne suffit */
+@import "tailwindcss";
+
+/* (facultatif) un peu de base globale */
+html, body, #root { height: 100%; }
+body {
+  background: #f8fafc; /* slate-50 */
+  color: #0f172a;      /* slate-900 */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
